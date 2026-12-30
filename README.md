@@ -89,6 +89,7 @@ Awesome Design Systems build with StencilJS.
 - [stencil-component-starter](https://github.com/ionic-team/stencil-component-starter) - Minimal starter project for building shareable web components with Stencil.
 - [stencil-app-starter](https://github.com/stencil-community/stencil-app-starter) - Minimal starter project for building web components with Stencil.
 - [stencil-ionic-starter](https://github.com/stencil-community/stencil-ionic-starter) - Ionic PWA starter with tabs layout and routes.
+- [stencil-storybook-boilerplate](https://github.com/artursopelnik/stencil-storybook-boilerplate) - Monorepo starter for design systems with Storybook, Style Dictionary and Next.js SSR.
 
 [Back to top](#contents)
 
